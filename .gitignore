@@ -1,0 +1,10 @@
+.env
+.vscode
+
+*.pyc
+__pycache__/
+
+.venv/
+.streamlit/
+
+#Alisha__123__@#__Bano

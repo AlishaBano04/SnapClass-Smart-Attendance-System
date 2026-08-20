@@ -1,5 +1,5 @@
 #Utility package
-
+streamlit
 numpy #Faster
 pandas
 scikit-learn
@@ -12,5 +12,7 @@ supabase
 bcrypt
 segno
 pillow
-streamlit
 
+
+librosa
+resemblyzer
